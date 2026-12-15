@@ -8,14 +8,14 @@ sold or active comparable listings in Melbourne before posting and adjust.
 
 ## 1. Air bike (post today)
 
-**Title:** Centr x HYROX Perform Series Air Bike, official HYROX bike, Melbourne pickup
+**Title:** Centr x HYROX Perform Series Air Bike, as new, official HYROX bike, Melbourne pickup
 
-**Price:** list $1,250, accept $1,000, floor $900 (estimate, see working at the bottom)
+**Price:** list $1,300, accept $1,100, floor $1,000 (estimate, see working at the bottom)
 
 **Description:**
 Centr x HYROX Perform Series Air Bike, the official air bike of HYROX. I couldn't find it listed new in Australia, so this is a hard one to get here. Great for HYROX prep, HIIT and conditioning.
 
-- Condition: [e.g. lightly used, fully working, minor cosmetic marks]
+- Condition: basically brand new, barely used, console fully working
 - Belt-driven fan: unlimited resistance and quieter than a chain drive
 - Console: RPM, speed, time, distance, calories, watts and heart rate, plus interval programs (20/10, 10/20, custom) and target programs
 - Seat adjusts up/down and forward/back, front footpegs for arms-only work
@@ -27,14 +27,15 @@ Pickup only from [suburb]. It weighs about 66 kg, so bring a second person and a
 
 Cash or bank transfer (must clear) at pickup. No holds without a deposit.
 
-**Photos (in this order):** full side view in good light, console switched on, Centr x HYROX branding close up, seat and handles, any wear marks.
+**Photos (in this order):** full side view in good light, console switched on and showing numbers, Centr x HYROX branding close up, seat and handles, fan and frame close up to show there is no wear.
 
 **Price working (estimate):**
 - New: Centr's US store lists it at $1,199, currency not stated, probably USD (sourced, shop.hyroxequipment.centr.com, sold out on 15 Dec 2026). Other retailers: C$1,599, £1,199, €1,439, US$1,699.
 - US$1,199 x about 1.5 (exchange rate assumed, not checked) = about A$1,800 new, before shipping.
 - Comparable: Assault AirBike Classic recommended retail A$1,999 (sourced, Evans Clarke auction listing).
-- Used gym gear in good condition usually sells for 55 to 65% of new (assumption) = A$1,000 to $1,200.
-- Not sold new in Australia, and HYROX is popular, so there's likely buyer demand. That's why the listing starts at $1,250.
+- Used gym gear in as-new condition usually sells for 60 to 70% of new (assumption) = A$1,080 to $1,260.
+- Not sold new in Australia, and HYROX is popular, so there's likely buyer demand. That's why the listing starts at $1,300 and leaves room to negotiate.
+- Day 3 with no serious enquiry: drop to $1,150.
 
 ---
 
