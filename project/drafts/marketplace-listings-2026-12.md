@@ -19,6 +19,7 @@ Centr x HYROX Perform Series Air Bike, the official air bike of HYROX. I couldn'
 - Belt-driven fan: unlimited resistance and quieter than a chain drive
 - Console: RPM, speed, time, distance, calories, watts and heart rate, plus interval programs (20/10, 10/20, custom) and target programs
 - Seat adjusts up/down and forward/back, front footpegs for arms-only work
+- Bluetooth on the console, bottle holder, front transport wheels
 - Max user weight 158 kg
 - Size about 158 x 77 x 146 cm (L x W x H), weight about 66 kg
 - Console runs on 2 D-cell batteries (included, already installed)
@@ -39,38 +40,42 @@ Cash or bank transfer (must clear) at pickup. No holds without a deposit.
 
 ---
 
-## 2. Nespresso machine with milk frother
+## 2. Nespresso machine with Aeroccino milk frother
 
-**Title:** Nespresso [Model] coffee machine with milk frother, works perfectly
+**Title:** Nespresso De'Longhi Inissia pod machine + Aeroccino 3 milk frother, Mentone
 
-**Price:**
-- Lattissima or Creatista (built-in milk system): list $220, accept $170 (estimate)
-- Essenza / Vertuo / Citiz with Aeroccino frother: list $110, accept $80 (estimate)
+**Model check:** from the photos this looks like a De'Longhi Inissia (EN80), but I'm not certain. Check the label under the machine and fix the title if it says something else (e.g. Essenza Mini EN85).
+
+**Price:** list $90 for both, accept $70 (estimate). Inissia is no longer sold new; Aeroccino 3 alone resells for roughly $40 to $50 (estimate).
 
 **Description:**
-Nespresso [Model] pod machine with [built-in milk system / Aeroccino milk frother]. Makes espresso, lungo, cappuccino and latte.
+Nespresso pod machine by De'Longhi with an Aeroccino 3 milk frother. Makes espresso and lungo at the touch of a button, and the Aeroccino does hot or cold milk froth for lattes and cappuccinos.
 
-- Fully working, recently cleaned and descaled [only say this if true]
-- Includes: machine, frother, [drip tray, water tank, manual, spare pods]
-- Uses [Original / Vertuo] pods
+- Both fully working
+- Uses Nespresso Original pods (also fits most supermarket compatible pods)
+- Includes: machine, drip tray, water tank, Aeroccino 3 with base and whisk
 
-Pickup from Mentone or can meet nearby. Cash or bank transfer on pickup.
+Pickup from Mentone. Cash or bank transfer on pickup.
+
+**Before photos:** wipe the Aeroccino lid and the machine top, and shoot on a clear bench. The current photos have workshop clutter behind them.
 
 ---
 
 ## 3. Makita cordless vacuum
 
-**Title:** Makita 18V cordless stick vacuum [Model], [with battery and charger / skin only]
+**Title:** Makita 18V LXT brushless cordless stick vacuum [DCL181F], [skin only / with battery and charger], Mentone
+
+**Model check:** brushless motor, High/Low/Off push buttons and a clear capsule dust cup point to the DCL181F, but confirm on the label under the handle where the battery goes.
 
 **Price:**
-- With battery and charger: list $160, accept $120 (estimate)
 - Skin only (no battery): list $80, accept $60 (estimate)
+- With 18V battery and charger: list $140, accept $110 (estimate)
 
 **Description:**
-Makita [Model] 18V LXT cordless stick vacuum. Strong suction, light, takes standard Makita 18V batteries.
+Makita 18V LXT brushless cordless stick vacuum. Light, strong suction, two speeds. Runs on any Makita 18V LXT battery, so it's ideal if you already own Makita tools.
 
-- Includes: [vacuum, floor head, crevice tool, battery (x Ah), charger]
-- Condition: [fully working, filter cleaned]
+- Includes: vacuum, wand, floor head, crevice tool [add battery and charger if included]
+- Fully working, normal marks from use
 
 Pickup from Mentone. Cash or bank transfer on pickup.
 
@@ -83,9 +88,9 @@ Pickup from Mentone. Cash or bank transfer on pickup.
 **Price:** list $15, accept $10 (estimate). New it's $25 at IKEA (sourced, ikea.com/au, Dec 2026). If it hasn't gone by day 3, list it as free to clear the space.
 
 **Description:**
-IKEA ANTILOP high chair [with tray / with safety belt]. Cleaned and ready to use. Legs pull off for easy transport.
+IKEA ANTILOP high chair with tray and safety belt, white. Cleaned and ready to use. Legs pull off for easy transport.
 
-- Includes: [chair, tray, safety belt, cushion]
+- Includes: chair, removable tray, safety belt
 - No cracks, all parts there
 - Smoke-free, pet-free home [only if true]
 
