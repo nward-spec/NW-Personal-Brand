@@ -8,27 +8,33 @@ sold or active comparable listings in Melbourne before posting and adjust.
 
 ## 1. Air bike (post today)
 
-**Title:** [Brand Model] Air Bike, fan resistance, great condition, Melbourne pickup
+**Title:** Centr x HYROX Perform Series Air Bike, official HYROX bike, Melbourne pickup
 
-**Price:**
-- Assault AirBike Classic / Elite, Rogue Echo, Concept2 BikeErg: list $950, accept $800 (estimate)
-- Mid-range (e.g. Cortex, Lifespan, Xebex): list $450, accept $350 (estimate)
-- Budget / unbranded: list $250, accept $180 (estimate)
+**Price:** list $1,250, accept $1,000, floor $900 (estimate, see working at the bottom)
 
 **Description:**
-[Brand Model] air bike for sale. Unlimited fan resistance, so it gets harder the harder you push. Ideal for HIIT, conditioning and warm-ups.
+Centr x HYROX Perform Series Air Bike, the official air bike of HYROX. I couldn't find it listed new in Australia, so this is a hard one to get here. Great for HYROX prep, HIIT and conditioning.
 
 - Condition: [e.g. lightly used, fully working, minor cosmetic marks]
-- Console: works, shows time, calories, distance, RPM, watts [delete any that don't apply]
-- Adjustable seat height and fore/aft
-- Footpegs for arms-only work [if it has them]
-- Footprint: about [length] x [width] cm, weight about [kg]
+- Belt-driven fan: unlimited resistance and quieter than a chain drive
+- Console: RPM, speed, time, distance, calories, watts and heart rate, plus interval programs (20/10, 10/20, custom) and target programs
+- Seat adjusts up/down and forward/back, front footpegs for arms-only work
+- Max user weight 158 kg
+- Size about 158 x 77 x 146 cm (L x W x H), weight about 66 kg
+- Console runs on 2 D-cell batteries [included / not included]
 
-Pickup only from [suburb]. It's heavy, so bring a second person and a car with fold-down seats or a ute. Has front wheels for rolling.
+Pickup only from [suburb]. It weighs about 66 kg, so bring a second person and a wagon or ute. It has front wheels so it rolls easily to the car.
 
-Cash or bank transfer at pickup. First to collect gets it.
+Cash or bank transfer (must clear) at pickup. No holds without a deposit.
 
-**Photos (in this order):** full side view in good light, console switched on, seat and handles, any wear marks, the bike next to something for scale.
+**Photos (in this order):** full side view in good light, console switched on, Centr x HYROX branding close up, seat and handles, any wear marks.
+
+**Price working (estimate):**
+- New: Centr's US store lists it at $1,199, currency not stated, probably USD (sourced, shop.hyroxequipment.centr.com, sold out on 15 Dec 2026). Other retailers: C$1,599, £1,199, €1,439, US$1,699.
+- US$1,199 x about 1.5 (exchange rate assumed, not checked) = about A$1,800 new, before shipping.
+- Comparable: Assault AirBike Classic recommended retail A$1,999 (sourced, Evans Clarke auction listing).
+- Used gym gear in good condition usually sells for 55 to 65% of new (assumption) = A$1,000 to $1,200.
+- Not sold new in Australia, and HYROX is popular, so there's likely buyer demand. That's why the listing starts at $1,250.
 
 ---
 
