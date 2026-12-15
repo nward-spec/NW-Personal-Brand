@@ -57,24 +57,21 @@ Nespresso pod machine by De'Longhi with an Aeroccino 3 milk frother. Makes espre
 
 Pickup from Mentone. Cash or bank transfer on pickup.
 
-**Before photos:** wipe the Aeroccino lid and the machine top, and shoot on a clear bench. The current photos have workshop clutter behind them.
-
 ---
 
 ## 3. Makita cordless vacuum
 
-**Title:** Makita 18V LXT brushless cordless stick vacuum [DCL181F], [skin only / with battery and charger], Mentone
+**Title:** Makita 18V LXT brushless cordless stick vacuum (DCL181F), tool only, Mentone
 
 **Model check:** brushless motor, High/Low/Off push buttons and a clear capsule dust cup point to the DCL181F, but confirm on the label under the handle where the battery goes.
 
-**Price:**
-- Skin only (no battery): list $80, accept $60 (estimate)
-- With 18V battery and charger: list $140, accept $110 (estimate)
+**Price:** list $80, accept $60 (estimate). Tool only, no battery or charger.
 
 **Description:**
 Makita 18V LXT brushless cordless stick vacuum. Light, strong suction, two speeds. Runs on any Makita 18V LXT battery, so it's ideal if you already own Makita tools.
 
-- Includes: vacuum, wand, floor head, crevice tool [add battery and charger if included]
+- Includes: vacuum, wand, floor head, crevice tool
+- Tool only: no battery or charger included
 - Fully working, normal marks from use
 
 Pickup from Mentone. Cash or bank transfer on pickup.
