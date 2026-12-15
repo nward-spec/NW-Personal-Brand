@@ -15,21 +15,19 @@ sold or active comparable listings in Melbourne before posting and adjust.
 **Description:**
 Centr x HYROX Perform Series Air Bike, the official air bike of HYROX. I couldn't find it listed new in Australia, so this is a hard one to get here. Great for HYROX prep, HIIT and conditioning.
 
-- Condition: basically brand new, barely used
+- Condition: basically brand new, barely used, console tested and working
 - Belt-driven fan: unlimited resistance and quieter than a chain drive
 - Console: RPM, speed, time, distance, calories, watts and heart rate, plus interval programs (20/10, 10/20, custom) and target programs
 - Seat adjusts up/down and forward/back, front footpegs for arms-only work
 - Max user weight 158 kg
 - Size about 158 x 77 x 146 cm (L x W x H), weight about 66 kg
-- Console runs on 2 D-cell batteries (not included)
+- Console runs on 2 D-cell batteries (included, already installed)
 
 Pickup only from Mentone. It weighs about 66 kg, so bring a second person and a wagon or ute. It has front wheels so it rolls easily to the car.
 
 Cash or bank transfer (must clear) at pickup. No holds without a deposit.
 
-**Before posting:** put 2 D-cell batteries in and check the console lights up. If it works, add "console tested and working" to the condition line. Take the batteries back out afterwards if you want to keep them.
-
-**Photos (in this order):** full side view in good light, console switched on and showing numbers (once tested), Centr x HYROX branding close up, seat and handles, fan and frame close up to show there is no wear.
+**Photos (in this order):** full side view in good light, console switched on and showing numbers, Centr x HYROX branding close up, seat and handles, fan and frame close up to show there is no wear.
 
 **Price working (estimate):**
 - New: Centr's US store lists it at $1,199, currency not stated, probably USD (sourced, shop.hyroxequipment.centr.com, sold out on 15 Dec 2026). Other retailers: C$1,599, £1,199, €1,439, US$1,699.
