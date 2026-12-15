@@ -78,18 +78,15 @@ Pickup from Mentone. Cash or bank transfer on pickup.
 
 ## 4. High chair
 
-**Title:** [Brand Model] high chair, clean, good condition
+**Title:** IKEA ANTILOP high chair with tray, clean, Mentone pickup
 
-**Price:**
-- Stokke Tripp Trapp (with baby set): list $220, accept $170 (estimate)
-- Mid-range (e.g. Joie, Chicco, Steelcraft): list $60, accept $40 (estimate)
-- IKEA Antilop: list $15 (estimate)
+**Price:** list $15, accept $10 (estimate). New it's $25 at IKEA (sourced, ikea.com/au, Dec 2026). If it hasn't gone by day 3, list it as free to clear the space.
 
 **Description:**
-[Brand Model] high chair. Cleaned and ready to use.
+IKEA ANTILOP high chair [with tray / with safety belt]. Cleaned and ready to use. Legs pull off for easy transport.
 
-- Includes: [tray, harness, cushion, baby set]
-- Harness and buckles all work, no cracks or missing parts
+- Includes: [chair, tray, safety belt, cushion]
+- No cracks, all parts there
 - Smoke-free, pet-free home [only if true]
 
 Pickup from Mentone. Cash or bank transfer on pickup.
